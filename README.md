@@ -1,8 +1,8 @@
-Python Smart Calculator
+# Python Smart Calculator
 
 This is my first Python calculator project built using Python.
 
-Features
+## Features
 
 - Addition
 - Subtraction
@@ -11,13 +11,13 @@ Features
 - Exit option
 - Division by zero handling
 
-Technologies Used
+## Technologies Used
 
 - Python
 
-What I Learned
+## What I Learned
 
 - Loops
 - Conditions
 - User input
-- Error handling
+- Basic division-by-zero handling
